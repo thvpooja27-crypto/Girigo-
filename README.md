@@ -1,0 +1,2 @@
+# Girigo-
+Death note 
